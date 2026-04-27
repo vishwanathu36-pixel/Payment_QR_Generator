@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Shop Payment QR Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Payment QR Generator</h2>
+
+      <input type="number" id="amount" placeholder="Amount (optional)" />
+
+      <button id="generateBtn" onclick="generateQR()">Generate Payment QR</button>
+
+      <div id="timerDisplay" style="display: none; margin: 10px 0; font-size: 14px; color: #d9534f;">
+        QR Code expires in: <span id="timer">10</span>s
+      </div>
+
+      <div id="qrContainer" style="position: relative; display: inline-block;">
+        <img id="qrImage" />
+        <div id="expiredOverlay" style="display: none; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.6); border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+          <span style="color: white; font-weight: bold; text-align: center; font-size: 12px;">EXPIRED</span>
+        </div>
+      </div>
+
+      <div id="expiredMessage" style="display: none; margin: 10px 0; padding: 10px; background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; border-radius: 4px; font-weight: bold;">
+        ⚠️ QR Expired - Generate New
+      </div>
+
+      <button id="regenerateBtn" onclick="regenerateQR()" style="display: none; background-color: #f0ad4e; width: 100%; padding: 10px; margin: 8px 0; color: Black; border-radius: 8px; cursor: pointer; border: none; font-weight: 500;">
+        Regenerate New QR
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+<!-- <input type="text" id="upi" placeholder="Enter UPI ID">
+    <input type="text" id="name" placeholder="Shop Name"> -->
+
+<!--     
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Shop Payment QR Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Payment QR Generator</h2>
+
+      <input type="number" id="amount" placeholder="Amount(Optional)" />
+
+      <button onclick="generateQR()">Generate Payment QR</button>
+
+      <img id="qrImage" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html> -->
